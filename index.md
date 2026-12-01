@@ -15,7 +15,7 @@ Welcome! I am a Carnegie Mellon University graduate with a B.S. in Electrical & 
 ## Professional Certificates
 - **[Google Cybersecurity Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/CEPSATA7LID4){:target="_blank"}**
 - **[Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/BZJMWOEXBT0G){:target="_blank"}**
-- **Johns Hopkins University COVID-19 Contact Tracing Certificate (HIPAA)**
+- **[Johns Hopkins University COVID-19 Contact Tracing Certificate (HIPAA)](https://www.coursera.org/account/accomplishments/verify/XG3T8RB97TBQ){:target="_blank"}**
 
 ---
 
