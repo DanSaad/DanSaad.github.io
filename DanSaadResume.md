@@ -36,7 +36,7 @@ Projects covering GRC & Risk Analysis, Security Infrastructure & SIEM, Threat In
 \- Automated Wazuh Daily Overview Reports to show total alert counts and catalogue security events by rule description, geolocation, and VirusTotal description.  
 \- Ran nmap scans on the local network.  
 
-***COVID-19 Case Investigator and Contact Tracer,*** &nbsp;|&nbsp; Jersey City Department of Health Apr 2021 - Apr 2022  
+***COVID-19 Case Investigator and Contact Tracer,*** &nbsp;|&nbsp; Jersey City Department of Health via TCML Apr 2021 - Apr 2022  
 \- Practiced crisis management and resolution in high-stress, low-trust environments. Executed rapid-response triage protocols to identify exposure vectors and neutralize further risk. Handled highly sensitive health data in strict compliance with HIPAA. Top-performer. Earned State of New Jersey Certificate of Recognition.  
 
 ## Skills
